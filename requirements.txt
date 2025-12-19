@@ -1,0 +1,37 @@
+# Dataset Analysis and Processing
+Pillow>=10.0.0
+numpy>=1.24.0
+pandas>=2.0.0
+tqdm>=4.65.0
+opencv-python>=4.8.0
+scikit-learn>=1.3.0
+scikit-image>=0.21.0
+
+# Visualization
+matplotlib>=3.5.0
+seaborn>=0.12.0
+plotly>=5.14.0
+
+# Data Management
+python-dateutil>=2.8.2
+openpyxl>=3.1.0
+xlrd>=2.0.1
+pyxlsb>=1.0.0
+
+# Deep Learning (Optional - for advanced analysis)
+torch>=2.0.0
+torchvision>=0.15.0
+tensorflow>=2.13.0
+
+# Web Framework (if needed for visualization)
+flask>=3.0.0
+flask-cors>=4.0.0
+
+# Jupyter for interactive analysis
+jupyter>=1.0.0
+ipykernel>=6.0.0
+ipywidgets>=8.0.0
+
+# Utility
+tqdm>=4.65.0
+colorama>=0.4.6
